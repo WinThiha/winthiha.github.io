@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://winthiha.github.io/singcomfy/sitemap.xml
